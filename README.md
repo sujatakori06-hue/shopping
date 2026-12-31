@@ -1,2 +1,2 @@
-# shopping
-create shopping managment
+# Attendence
+create Attendence managment
